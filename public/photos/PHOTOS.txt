@@ -1,0 +1,17 @@
+Place your photos here:
+
+  papa.jpg          — main photo (Call Papa page)
+  memory-01.jpg     — gallery photo 1
+  memory-02.jpg     — gallery photo 2
+  memory-03.jpg     — gallery photo 3
+  memory-04.jpg     — gallery photo 4
+  memory-05.jpg     — gallery photo 5
+  memory-06.jpg     — gallery photo 6
+
+Edit names & paths in:  src/config/site.js
+
+Supported formats: .jpg  .jpeg  .png  .webp
+
+After adding photos, refresh the browser (npm run dev must be running).
+
+When hosting: these files are copied automatically on  npm run build
